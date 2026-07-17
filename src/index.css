@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0b0f19; /* Sleek dark theme background */
+  color: #f1f5f9;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Ensure the viewport elements have a black background and are positioned relatively */
+.cornerstone-viewport {
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  position: relative;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  min-height: auto;
+  border-inline: none;
+  display: flex;
+  flex-direction: column;
+}
